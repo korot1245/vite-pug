@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@import "./fonts.css";
+
+:root {
+    --font-base: "Roboto", sans-serif;
+    --index: calc(1vw + 1vh);
+}
+
+body {
+    font-family: var(--font-base);
+}

@@ -1,0 +1,12 @@
+doctype html
+html(lang="ru")
+  include ../includes/_head.pug
+  body
+    include ../includes/_header.pug
+    main
+      block content
+    block styles
+        link(rel="stylesheet" href="../../src/styles/app.css")
+    block scripts
+        script(type="module" src="../../src/scripts/app.js")
+    block styles 
